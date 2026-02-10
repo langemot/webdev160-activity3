@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 3: Dynamic Greeting Card</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Activity 3: Dynamic Greeting Card</h1>
+    
+    <div class="card-container">
+        <h2 id="greeting-message"></h2>
+        <img id="greeting-image" src="https://picsum.photos/400/300?random=1" alt="Greeting card image">
+        
+        <div class="controls">
+            <button onclick="changeToBirthday()">Birthday</button>
+            <button onclick="changeToHoliday()">Holiday</button>
+            <button onclick="changeToThankYou()">Thank You</button>
+            <button onclick="changeToCongrats()">Congratulations</button>
+            <button onclick="randomGreeting()">Random Greeting</button>
+            <button onclick="personalizeCard()">Personalize</button>
+        </div>
+    </div>
+
+    <div id="output"></div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
